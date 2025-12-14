@@ -1,4 +1,3 @@
-Welcome to the Automated-Vehicle-Detection-Using-YOLOv8-2025 wiki!
 Here is a **clean, professional README.md** for your **YOLOv8 Vehicle Detection project**.
 You can copy this directly into `README.md` in your GitHub repository.
 
